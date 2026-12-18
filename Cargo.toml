@@ -1,0 +1,18 @@
+[package]
+name = "ara2039"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2039 Disaster Response Robot Planner - local trilingual planner, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2039"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2039"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
