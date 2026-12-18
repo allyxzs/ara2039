@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Sector A1",
+      "demand": 46,
+      "capacity": 50,
+      "urgency": 5
+    },
+    {
+      "name": "Sector A2",
+      "demand": 38,
+      "capacity": 50,
+      "urgency": 4
+    },
+    {
+      "name": "Sector B1",
+      "demand": 49,
+      "capacity": 50,
+      "urgency": 5
+    },
+    {
+      "name": "Sector B2",
+      "demand": 27,
+      "capacity": 45,
+      "urgency": 3
+    },
+    {
+      "name": "Comms relay",
+      "demand": 8.6,
+      "capacity": 10.0,
+      "urgency": 4
+    },
+    {
+      "name": "Medical cache",
+      "demand": 5.2,
+      "capacity": 8.0,
+      "urgency": 3
+    }
+  ]
+}
